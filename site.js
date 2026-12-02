@@ -23,7 +23,7 @@
       home: {
         subtitle: "SECURITY ENGINEERING LAB",
         intro:
-          "클라우드 및 인프라 보안을 중심으로 기술 이론, 실습, 프로젝트와 문제 해결 과정을 기록하는 개인 기술 연구실입니다.",
+          "Cloud Security Engineer Suah Park의 개인 기술 연구실입니다. 클라우드 및 인프라 보안을 중심으로 이론, 실습, 프로젝트와 문제 해결 과정을 기록합니다.",
         focus: "Focus Areas",
         explore: "Explore the Lab",
         archive: "Technical Archive",
@@ -83,7 +83,7 @@
       home: {
         subtitle: "SECURITY ENGINEERING LAB",
         intro:
-          "A personal technical lab documenting cloud and infrastructure security studies, hands-on experiments, engineering projects, and technical problem-solving.",
+          "A personal technical lab by Suah Park, Cloud Security Engineer, documenting cloud and infrastructure security studies, hands-on experiments, engineering projects, and technical problem-solving.",
         focus: "Focus Areas",
         explore: "Explore the Lab",
         archive: "Technical Archive",
@@ -156,7 +156,9 @@
     "Linux",
     "Kubernetes",
     "Terraform",
-    "Security Automation"
+    "Security Automation",
+    "DevSecOps",
+    "AI Security"
   ];
 
   const page =
@@ -329,7 +331,15 @@
 
         ${section(
           t.focus,
-          renderTags(focusAreas)
+          `<p class="section-description">${ko
+            ? "기술 관심 분야 및 학습·확장 영역입니다. 실무 숙련도나 완료된 프로젝트를 의미하지 않습니다."
+            : "Technical interests and areas of ongoing development, not claims of professional proficiency or completed projects."}</p>${renderTags([
+              "Cloud Security",
+              "Security Engineering",
+              "Security Automation",
+              "DevSecOps",
+              "AI Security"
+            ])}`
         )}
 
         ${section(
@@ -535,11 +545,11 @@
       <footer class="site-footer">
         <div class="container footer-inner">
           <span>
-            © 2026 Security Engineering Lab
+            © 2026 Suah Park · Security Engineering Lab
           </span>
 
           <span>
-            Personal Engineering Archive
+            <a href="https://github.com/suah-sec" aria-label="GitHub profile: suah-sec">GitHub · @suah-sec</a>
           </span>
         </div>
       </footer>

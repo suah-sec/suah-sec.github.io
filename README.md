@@ -2,7 +2,15 @@ Security Engineering Lab
 
 Learn by Building. Validate by Testing. Document the Process.
 
-A personal engineering lab for exploring, implementing, and documenting practical security across Cloud, Infrastructure, Kubernetes, and AI.
+A personal engineering lab for exploring, implementing, and documenting practical security across cloud, infrastructure, Kubernetes, and AI.
+
+**Suah Park — Cloud Security Engineer**
+
+- GitHub: [@suah-sec](https://github.com/suah-sec)
+- Portfolio: [suah-sec.github.io](https://suah-sec.github.io)
+- Repository: [suah-sec/suah-sec.github.io](https://github.com/suah-sec/suah-sec.github.io)
+
+Current role: Cloud Security Engineer. Technical interests and areas of ongoing development: Cloud Security, Security Engineering, Security Automation, DevSecOps, and AI Security. Lab topics and planned projects do not imply completed work or production experience.
 
 This repository serves as a long-term technical archive of hands-on projects, security studies, engineering experiments, and reproducible documentation.
 
@@ -25,7 +33,7 @@ Focus Areas
 * ☁️ Cloud Security — AWS, Microsoft Azure, Google Cloud, and multi-cloud environments
 * ☸️ Kubernetes Security — Container and orchestration security
 * 🖥️ Infrastructure Security — Linux, networking, identity, and access control
-* 🔧 Security Automation — Infrastructure as Code and security tooling
+* 🔧 Security Automation & DevSecOps — Infrastructure as Code, security tooling, and CI/CD security
 * 🤖 AI Security — AI workloads, runtime security, and emerging security considerations
 
 ⸻
@@ -45,9 +53,10 @@ Planned Projects
 
 The following topics are planned for future implementation and documentation:
 
-* Cloud Security Baseline — Cloud configuration and security control validation
-* Kubernetes Security Platform — Cluster security and workload protection
-* AI Runtime Security — Security considerations for AI workloads
+* P01. Cloud & Application Security Assessment — Cloud and application security assessment, remediation, and retesting
+* P02. Security Automation & DevSecOps Engineering — Security automation, IaC validation, and CI/CD security controls
+* Case Study. ISMS-P Audit Readiness — A personal mock audit and control assessment, not an actual certification engagement
+* P03. Enterprise AI Agent Security Validation — Lab-scale Agent, RAG, and MCP security design and testing
 
 Project scopes and implementation details may change as the work progresses.
 
@@ -84,7 +93,7 @@ Documentation Principles
 
 Privacy & Disclosure
 
-Professional profile details are maintained separately from this public repository.
+Detailed professional history and private profile information are maintained separately from this public repository.
 
 This repository is intended to contain no confidential company, customer, or internal environment information.
 
